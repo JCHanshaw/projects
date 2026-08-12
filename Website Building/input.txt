@@ -1,0 +1,5 @@
+# This header uses Markdown format
+These words will be enclosed in paragraph tags. 
+
+The previous blank line will include a break tag. 
+## This will be a smaller heading
